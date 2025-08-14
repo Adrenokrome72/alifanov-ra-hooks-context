@@ -1,0 +1,371 @@
+/* Глобальные стили */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+button, .button {
+  cursor: pointer;
+}
+
+/* Навигация */
+nav {
+  background-color: #2c3e50;
+  padding: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ecf0f1;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #1a252f;
+}
+
+/* Главная страница */
+.home-container {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.button {
+  text-decoration: none;
+  background-color: #3498db;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.button:hover {
+  background-color: #2980b9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Общие стили для страниц */
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.page-title {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+/* Центрирование заголовка для второго задания */
+.user-details-container h1 {
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+/* Стили для первой части (useJsonFetch Hook) */
+.hook-components {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.hook-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hook-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  background-color: #3498db;
+  color: white;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.card-url {
+  padding: 10px 20px;
+  background-color: #f8f9fa;
+  font-size: 14px;
+  color: #6c757d;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.card-body {
+  padding: 20px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.data-state {
+  background-color: #d4edda;
+  border-left: 4px solid #28a745;
+}
+
+.error-state {
+  background-color: #f8d7da;
+  border-left: 4px solid #dc3545;
+}
+
+.loading-state {
+  background-color: #cce5ff;
+  border-left: 4px solid #007bff;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.status-indicator .spinner {
+  margin-right: 10px;
+}
+
+.status-label {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.status-value {
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+pre {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 15px;
+  border-radius: 4px;
+  overflow-x: auto;
+  max-height: 300px;
+  margin-top: 10px;
+}
+
+/* Таймер для LoadingComponent */
+.timer-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.timer {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Стили для второй части (User Details) */
+.user-page {
+  display: flex;
+  max-width: 800px;
+  margin: 20px auto;
+  gap: 20px;
+  padding: 0;
+}
+
+.user-list {
+  width: 200px;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.user-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-list li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  font-size: 14px;
+  color: #333;
+  font-weight: 400;
+}
+
+.user-list li:hover {
+  background-color: #f5f5f5;
+}
+
+.user-list li.selected {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.user-list li:last-child {
+  border-bottom: none;
+}
+
+.user-details {
+  flex: 1;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  padding: 20px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.user-info {
+  width: 100%;
+  max-width: 300px;
+}
+
+.user-info p {
+  margin: 8px 0;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  display: flex;
+}
+
+.user-info p:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: bold;
+  color: #555;
+  display: inline-block;
+  width: 70px;
+}
+
+.info-value {
+  color: #333;
+  flex: 1;
+  font-weight: 400;
+}
+
+.no-selection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #999;
+  font-style: italic;
+}
+
+.loading-details {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+}
+
+/* Анимации */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+.pulse {
+  animation: pulse 1.5s infinite;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .hook-components {
+    grid-template-columns: 1fr;
+  }
+  
+  .user-page {
+    flex-direction: column;
+  }
+  
+  .user-list, .user-details {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .button-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .button-container a {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
